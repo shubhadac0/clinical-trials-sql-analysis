@@ -8,7 +8,7 @@ I chose this dataset because it is real, large and messy, and it connects SQL pr
 
 ### Key Takeaways
 
-- **Registrations keep growing:** trials registered per year rose about 53% from 2016 to 2024 (26,504 to 40,522), with no visible COVID-related dip.
+- **Registrations keep growing:** trials registered per year rose about 53% from 2016 to 2024 (26,504 to 40,534), with no visible COVID-related dip.
 - **Most registered studies are not phased drug trials:** over half are non-interventional ("NA") or have no phase recorded.
 - **Geography:** the US hosts roughly 3x more industry-sponsored trials than the next country (Germany).
 - **Sponsor behavior differs:** industry concentrates on Phase 1 and Phase 3, while academic and hospital sponsors dominate volume and skew toward non-interventional studies. Only one pharma company (AstraZeneca) is among the top 10 lead sponsors by trial count since 2020.
@@ -76,7 +76,7 @@ The AACT login is read-only, so you can't change the data. All table names inclu
 ### 1. Trial Registration Growth (2016–2024)
 *Query 1 in `queries.sql` · Result: `results/01_trials_per_year.csv`*
 
-Clinical trial registrations grew steadily from 26,504 (2016) to 40,522 (2024) — roughly 53% growth over 8 years, with no visible COVID-related dip. Numbers for 2027 onward drop off sharply, reflecting estimated future start dates rather than reduced activity. A handful of outlier entries (e.g., trials dated 2097, 2099) suggest data entry errors in the raw registry — worth flagging as a data quality note.
+Clinical trial registrations grew steadily from 26,504 (2016) to 40,534 (2024) — roughly 53% growth over 8 years, with no visible COVID-related dip. Numbers for 2027 onward drop off sharply, reflecting estimated future start dates rather than reduced activity. A handful of outlier entries (e.g., trials dated 2097, 2099) suggest data entry errors in the raw registry — worth flagging as a data quality note.
 
 ### 2. Trial Phase Distribution
 *Query 2 in `queries.sql` · Result: `results/02_phase_distribution.csv`*
